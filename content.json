@@ -1,0 +1,945 @@
+{
+  "brand": "FractalFoundry",
+  "accent": "#C3F980",
+  "background": "#101210",
+  "heroTitle": "Mniej chaosu. Więcej kontroli.",
+  "heroSubtitle": "Dedykowane systemy CRM, automatyzacja procesów i inteligentne aplikacje biznesowe dla małych i średnich firm.",
+  "heroPrimary": "Poznaj nasze rozwiązania",
+  "heroSecondary": "Porozmawiajmy o wdrożeniu",
+  "products": [
+    {
+      "id": "proflow",
+      "name": "Proflow",
+      "color": "#C3F980",
+      "icon": "▤",
+      "tagline": "Cała firma. Jeden system.",
+      "description": "Zadania, zespół, klienci, poczta, kalendarz, dokumentacja i sprzedaż w jednym środowisku pracy.",
+      "benefits": [
+        "Widzisz, kto nad czym pracuje",
+        "Łączysz informacje z wielu narzędzi",
+        "Reagujesz na problemy wcześniej"
+      ],
+      "cta": "Chcę zobaczyć Proflow w działaniu.",
+      "modules": [
+        {
+          "name": "Inteligentny pulpit firmy",
+          "features": [
+            "Plan dnia.",
+            "Sprawy wymagające działania.",
+            "Zaległe zadania.",
+            "Spotkania.",
+            "Nowe wiadomości.",
+            "Raport końca dnia.",
+            "Status sklepów i systemów."
+          ],
+          "benefit": "Zaczynasz dzień od spraw, które wymagają reakcji.",
+          "description": "Plan dnia.",
+          "problem": "Brak wspólnego obrazu dnia, zaległości i alarmów.",
+          "source": "4",
+          "icon": "▤"
+        },
+        {
+          "name": "Zarządzanie zadaniami i projektami",
+          "features": [
+            "Tablice Kanban.",
+            "Widoki listy i osi czasu.",
+            "Priorytety.",
+            "Podzadania.",
+            "Checklisty.",
+            "Zadania cykliczne.",
+            "Zależności pomiędzy zadaniami.",
+            "Przepływy pracy.",
+            "Odbiór i zatwierdzanie wykonanych zadań.",
+            "Komentarze, wzmianki i załączniki.",
+            "Projekty prywatne."
+          ],
+          "benefit": "Każde zadanie ma właściciela, etap i termin.",
+          "description": "Tablice Kanban.",
+          "problem": "Zadania giną między narzędziami, a etapy i terminy są niejasne.",
+          "source": "5",
+          "icon": "◇"
+        },
+        {
+          "name": "Zarządzanie zespołem",
+          "features": [
+            "Przydzielanie obowiązków.",
+            "Widok obciążenia pracowników.",
+            "Kontrola terminów.",
+            "Planowanie pracy zespołu.",
+            "Raportowanie postępów.",
+            "Zarządzanie zaległościami."
+          ],
+          "benefit": "Rozdzielasz pracę bez ręcznego ustalania statusu.",
+          "description": "Przydzielanie obowiązków.",
+          "problem": "Nierównomierne obciążenie i brak informacji o odpowiedzialności.",
+          "source": "9",
+          "icon": "↗"
+        },
+        {
+          "name": "Raportowanie i analityka",
+          "features": [
+            "Zadania ukończone, otwarte i zaległe.",
+            "Postępy projektów.",
+            "Porównywanie okresów.",
+            "Aktywność użytkowników.",
+            "Historia logowań."
+          ],
+          "benefit": "Widzisz postęp i zaległości bez osobnego raportu.",
+          "description": "Zadania ukończone, otwarte i zaległe.",
+          "problem": "Postęp pracy trzeba ręcznie odtwarzać z wielu źródeł.",
+          "source": "10",
+          "icon": "✦"
+        },
+        {
+          "name": "Sztuczna inteligencja w codziennej pracy",
+          "features": [
+            "Tworzenie propozycji zadań z notatek.",
+            "Analiza transkrypcji spotkań.",
+            "Proponowanie osób odpowiedzialnych, terminów i priorytetów.",
+            "Dyktowanie po polsku.",
+            "Dodawanie zadań naturalnym językiem.",
+            "Szybkie polecenia.",
+            "Zatwierdzanie propozycji AI przez użytkownika."
+          ],
+          "benefit": "Zamieniasz ustalenia w zadania po zatwierdzeniu.",
+          "description": "Tworzenie propozycji zadań z notatek.",
+          "problem": "Ręczne przepisywanie ustaleń ze spotkań do list zadań.",
+          "source": "8",
+          "icon": "⌘"
+        },
+        {
+          "name": "Komunikator firmowy",
+          "features": [
+            "Kanały zespołowe.",
+            "Wiadomości prywatne.",
+            "Pliki, zdjęcia i wiadomości głosowe.",
+            "Wzmianki i reakcje.",
+            "Przypinanie wiadomości.",
+            "Obsługa rozmów z klientami ze stron WWW.",
+            "Asystent AI z możliwością przekazania rozmowy człowiekowi."
+          ],
+          "benefit": "Ustalenia zespołu i rozmowy z klientami pozostają w jednym miejscu.",
+          "description": "Kanały zespołowe.",
+          "problem": "Rozmowy zespołu i klientów rozproszone po kanałach.",
+          "source": "11",
+          "icon": "◉"
+        },
+        {
+          "name": "Inteligentna poczta firmowa",
+          "features": [
+            "Wspólne skrzynki pocztowe.",
+            "Obsługa wielu kont.",
+            "Foldery i wątki.",
+            "Szkice odpowiedzi przygotowywane przez AI.",
+            "Wykorzystanie firmowej bazy wiedzy.",
+            "Zamiana wiadomości e-mail w zadanie.",
+            "Załączniki i stopki firmowe.",
+            "Integracja IMAP/SMTP."
+          ],
+          "benefit": "Łatwiej dzielisz obsługę wspólnych skrzynek.",
+          "description": "Wspólne skrzynki pocztowe.",
+          "problem": "Wspólne skrzynki bez jasnego podziału obsługi.",
+          "source": "12",
+          "icon": "▤"
+        },
+        {
+          "name": "Kalendarz biznesowy",
+          "features": [
+            "Widok dnia, tygodnia i miesiąca zgodnie z dostępnymi funkcjami produktu.",
+            "Spotkania i terminy zadań.",
+            "Zaproszenia e-mail.",
+            "Wyszukiwanie wolnych terminów.",
+            "Synchronizacja z Google, iCloud i Outlookiem."
+          ],
+          "benefit": "Widzisz spotkania i terminy obok siebie.",
+          "description": "Widok dnia, tygodnia i miesiąca zgodnie z dostępnymi funkcjami produktu.",
+          "problem": "Terminy zadań i spotkania znajdują się w różnych aplikacjach.",
+          "source": "13",
+          "icon": "◇"
+        },
+        {
+          "name": "Monitoring systemów i alarmy",
+          "features": [
+            "Monitorowanie działania sklepów internetowych.",
+            "Kontrola certyfikatów SSL.",
+            "Testowanie koszyków.",
+            "Kontrola poczty.",
+            "Kontrola płatności i faktur.",
+            "Powiadomienia o wykrytych problemach."
+          ],
+          "benefit": "Reagujesz na problemy techniczne wcześniej.",
+          "description": "Monitorowanie działania sklepów internetowych.",
+          "problem": "Awarie sklepów i płatności wychodzą na jaw zbyt późno.",
+          "source": "15",
+          "icon": "↗"
+        },
+        {
+          "name": "Zarządzanie e-commerce",
+          "features": [
+            "Integracja WooCommerce.",
+            "Zamówienia.",
+            "Przychody.",
+            "Porzucone koszyki.",
+            "Konwersja.",
+            "Marże i narzuty.",
+            "Najczęściej kupowane produkty.",
+            "Stany magazynowe.",
+            "Eksport danych dla księgowości."
+          ],
+          "benefit": "Masz bieżący obraz sprzedaży.",
+          "description": "Integracja WooCommerce.",
+          "problem": "Wyniki sklepów trzeba sprawdzać w wielu panelach.",
+          "source": "16",
+          "icon": "✦"
+        },
+        {
+          "name": "Rentowność przedsiębiorstwa",
+          "features": [
+            "Przychody i marża.",
+            "Koszty stałe.",
+            "Wynik poszczególnych firm.",
+            "Rentowność produktów.",
+            "Analiza wyników w czasie."
+          ],
+          "benefit": "Widzisz, jak marża pokrywa koszty stałe.",
+          "description": "Przychody i marża.",
+          "problem": "Przychód nie pokazuje, czy marża pokrywa koszty.",
+          "source": "17",
+          "icon": "⌘"
+        },
+        {
+          "name": "Sprzedaż hurtowa B2B",
+          "features": [
+            "Kartoteka klientów hurtowych.",
+            "Indywidualne rabaty.",
+            "Zamówienia i płatności.",
+            "Zestawienia handlowe.",
+            "Monitoring cen konkurencji.",
+            "Automatyczne zadania dla handlowców po przekroczeniu ustalonych progów cenowych."
+          ],
+          "benefit": "Porządkujesz obsługę hurtu i monitoring cen.",
+          "description": "Kartoteka klientów hurtowych.",
+          "problem": "Ręczne rozliczanie rabatów i sprawdzanie konkurencji.",
+          "source": "17",
+          "icon": "◉"
+        },
+        {
+          "name": "Cyfrowa mapa firmy",
+          "features": [
+            "Dokumenty firmowe.",
+            "Historia wersji.",
+            "Linki i katalogi.",
+            "Notatki.",
+            "Informacje o dostępach.",
+            "Integracja Dysku Google i serwerów NAS.",
+            "Kontrola dostępności plików."
+          ],
+          "benefit": "Zespół łatwiej odnajduje dokumenty.",
+          "description": "Dokumenty firmowe.",
+          "problem": "Dokumenty, notatki i linki trudno odnaleźć.",
+          "source": "18",
+          "icon": "▤"
+        },
+        {
+          "name": "Obsługa zapisów klientów",
+          "features": [
+            "Lista rezerwowa.",
+            "Zapisy klientów z czatu na stronie.",
+            "Statusy obsługi.",
+            "Przydzielanie specjalistów.",
+            "Notatki.",
+            "Eksport do arkusza."
+          ],
+          "benefit": "Zapisy z witryny trafiają do uporządkowanej listy.",
+          "description": "Lista rezerwowa.",
+          "problem": "Zapytania klientów pozostają w rozmowach na stronie.",
+          "source": "18",
+          "icon": "◇"
+        },
+        {
+          "name": "Integracje",
+          "features": [
+            "WooCommerce, faktury, Ceneo, poczta IMAP/SMTP, kalendarze Google, iCloud i Outlook, Dysk Google, NAS, czat WWW, eduVULCAN.",
+            "Przykład: AI odczytuje grafiki z PDF i zdjęć i zamienia je na uporządkowany plan."
+          ],
+          "benefit": "Łączysz narzędzia bez ręcznego przepisywania.",
+          "description": "WooCommerce, faktury, Ceneo, poczta IMAP/SMTP, kalendarze Google, iCloud i Outlook, Dysk Google, NAS, czat WWW, eduVULCAN.",
+          "problem": "Ręczne przenoszenie danych między systemami.",
+          "source": "19",
+          "icon": "↗"
+        },
+        {
+          "name": "Dostępność i bezpieczeństwo",
+          "features": [
+            "Komputer, telefon i tablet.",
+            "Instalacja aplikacji z przeglądarki.",
+            "Aplikacja na Maca.",
+            "Powiadomienia push.",
+            "Widżety.",
+            "Jasny i ciemny motyw.",
+            "Uwierzytelnianie dwuskładnikowe.",
+            "Uprawnienia do modułów.",
+            "Prywatne projekty.",
+            "Historia logowań i urządzeń.",
+            "Kopie przed zmianami systemu.",
+            "Dane na serwerze firmy w opisanym modelu wdrożenia."
+          ],
+          "benefit": "Dostęp zależy od roli i urządzenia.",
+          "description": "Komputer, telefon i tablet.",
+          "problem": "Niejasny zakres dostępu do modułów i projektów.",
+          "source": "21",
+          "icon": "✦"
+        }
+      ],
+      "visible": true,
+      "media": []
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "color": "#C3F980",
+      "icon": "✦",
+      "tagline": "Twoja firma na WhatsAppie.",
+      "description": "Poczta, kalendarz, dokumenty, zadania i firmowe informacje dostępne w naturalnej rozmowie.",
+      "benefits": [
+        "Mniej przełączania aplikacji",
+        "Zadania i szkice w jednym czacie",
+        "Istotne działania pod kontrolą"
+      ],
+      "cta": "Chcę mieć własną asystentkę AI.",
+      "modules": [
+        {
+          "name": "Osobista asystentka właściciela",
+          "features": [
+            "Plan dnia.",
+            "Spotkania.",
+            "Pilne wiadomości.",
+            "Zaległe zadania.",
+            "Przypomnienia.",
+            "Raporty okresowe.",
+            "Pamięć ustaleń i preferencji."
+          ],
+          "benefit": "Zaczynasz dzień od jednego pytania.",
+          "description": "Plan dnia.",
+          "problem": "Plan dnia trzeba składać z wielu źródeł.",
+          "source": "4",
+          "icon": "▤"
+        },
+        {
+          "name": "Inteligentna poczta",
+          "features": [
+            "Podsumowania nowych wiadomości.",
+            "Wyszukiwanie korespondencji.",
+            "Przygotowywanie szkiców odpowiedzi.",
+            "Dodawanie załączników.",
+            "Obsługa wielu skrzynek.",
+            "Wysyłka po zatwierdzeniu."
+          ],
+          "benefit": "Przygotowujesz odpowiedzi bez otwierania wielu skrzynek.",
+          "description": "Podsumowania nowych wiadomości.",
+          "problem": "Typowe odpowiedzi powstają od zera, a skrzynki są rozproszone.",
+          "source": "5",
+          "icon": "◇"
+        },
+        {
+          "name": "Zarządzanie zadaniami",
+          "features": [
+            "Tworzenie zadań poprzez rozmowę.",
+            "Przydzielanie pracowników.",
+            "Ustalanie terminów.",
+            "Przypisywanie projektów.",
+            "Integracja z Proflow lub CRM firmy.",
+            "Sprawdzanie zaległości i postępu zespołu.",
+            "Informacja o osobie zlecającej."
+          ],
+          "benefit": "Zapisujesz ustalenia w systemie zamiast zostawiać je w czacie.",
+          "description": "Tworzenie zadań poprzez rozmowę.",
+          "problem": "Ustalenia z czatów nie trafiają do systemu zadań.",
+          "source": "6",
+          "icon": "↗"
+        },
+        {
+          "name": "Obsługa głosowa",
+          "features": [
+            "Rozpoznawanie wiadomości głosowych.",
+            "Transkrypcja po polsku.",
+            "Lokalna transkrypcja Whisper w opisanej konfiguracji.",
+            "Zamiana mowy w polecenia, zadania i notatki.",
+            "Dyktowanie wiadomości e-mail."
+          ],
+          "benefit": "Dyktujesz zamiast przepisywać wiadomości.",
+          "description": "Rozpoznawanie wiadomości głosowych.",
+          "problem": "Głosówki trzeba odsłuchiwać i przepisywać.",
+          "source": "7",
+          "icon": "✦"
+        },
+        {
+          "name": "Inteligentne wyszukiwanie dokumentów",
+          "features": [
+            "Dokumenty z serwerów NAS.",
+            "Dysk Google.",
+            "Arkusze i dokumenty.",
+            "Umowy, faktury i oferty.",
+            "Streszczenia treści.",
+            "Wskazywanie źródła odpowiedzi.",
+            "Ścieżki do dokumentów i numery stron.",
+            "Ograniczony dostęp do poufnych folderów."
+          ],
+          "benefit": "Otrzymujesz odpowiedź wraz ze źródłem.",
+          "description": "Dokumenty z serwerów NAS.",
+          "problem": "Znalezienie konkretnego dokumentu zajmuje czas.",
+          "source": "8",
+          "icon": "⌘"
+        },
+        {
+          "name": "Asystentka zespołu",
+          "features": [
+            "Rozmowy prywatne.",
+            "Obsługa grup WhatsApp.",
+            "Wywoływanie przez @Lisa.",
+            "Różne uprawnienia dla pracowników.",
+            "Dostęp tylko do przydzielonych projektów i dokumentów.",
+            "Rozpoznawanie użytkowników po numerze telefonu."
+          ],
+          "benefit": "Każdy korzysta tylko ze swojego zakresu.",
+          "description": "Rozmowy prywatne.",
+          "problem": "Zespół musi pytać właściciela o informacje i statusy.",
+          "source": "10",
+          "icon": "◉"
+        },
+        {
+          "name": "Wsparcie strony WWW i e-commerce",
+          "features": [
+            "Szkice wpisów i stron WordPress.",
+            "Odczytywanie informacji o produktach WooCommerce.",
+            "Przygotowywanie treści do zatwierdzenia."
+          ],
+          "benefit": "Przygotowujesz treści do zatwierdzenia.",
+          "description": "Szkice wpisów i stron WordPress.",
+          "problem": "Treści strony i dane produktów wymagają przełączania narzędzi.",
+          "source": "12",
+          "icon": "▤"
+        },
+        {
+          "name": "Integracje",
+          "features": [
+            "WhatsApp → Lisa → poczta, kalendarz, Proflow, dokumenty, WordPress i WooCommerce.",
+            "Google Workspace, NAS, IMAP/SMTP, Gmail, Claude, Hermes Agent i Whisper."
+          ],
+          "benefit": "Korzystasz z istniejących narzędzi przez rozmowę.",
+          "description": "WhatsApp → Lisa → poczta, kalendarz, Proflow, dokumenty, WordPress i WooCommerce.",
+          "problem": "Firmowe dane i aplikacje nie tworzą wspólnego przepływu pracy.",
+          "source": "12",
+          "icon": "◇"
+        },
+        {
+          "name": "Bezpieczeństwo i kontrola",
+          "features": [
+            "Zgody na istotne działania.",
+            "Mechanizmy /approve i /deny.",
+            "Wysyłka korespondencji po akceptacji.",
+            "Publikowanie treści po zatwierdzeniu.",
+            "Serwer plików w trybie odczytu.",
+            "Ograniczenie poleceń administracyjnych do właściciela.",
+            "Brak wykonywania przelewów i zakupów.",
+            "Ochrona przed poleceniami ukrytymi w treści dokumentów i wiadomości.",
+            "Rozdzielenie uprawnień członków zespołu.",
+            "Nagrania mogą być transkrybowane lokalnie; niezbędny tekst może trafić do zewnętrznego modelu AI."
+          ],
+          "benefit": "Zachowujesz decyzję o istotnych operacjach.",
+          "description": "Zgody na istotne działania.",
+          "problem": "Istotne działania AI wymagają wyraźnej kontroli.",
+          "source": "11",
+          "icon": "↗"
+        },
+        {
+          "name": "Wdrożenie i wymagania",
+          "features": [
+            "Analiza systemów i uprawnień.",
+            "Instalacja na komputerze Mac działającym w firmie.",
+            "Osobny numer WhatsApp.",
+            "Konto API dostawcy modelu AI.",
+            "Konfiguracja integracji.",
+            "Szkolenie zespołu.",
+            "Koszty AI zależne od rzeczywistego wykorzystania."
+          ],
+          "benefit": "Włączasz tylko potrzebne integracje.",
+          "description": "Analiza systemów i uprawnień.",
+          "problem": "Wdrożenie wymaga dopasowania integracji i uprawnień.",
+          "source": "14",
+          "icon": "✦"
+        }
+      ],
+      "visible": true,
+      "media": []
+    },
+    {
+      "id": "prolex",
+      "name": "ProLex",
+      "color": "#C3F980",
+      "icon": "§",
+      "tagline": "Od rozmowy z klientem do pisma.",
+      "description": "Sprawy, pisma procesowe, dowody, fakty i terminy w jednym środowisku pracy kancelarii.",
+      "benefits": [
+        "Porządkujesz materiał dowodowy",
+        "Tworzysz pisma z formatek",
+        "Łączysz fakty z dowodami"
+      ],
+      "cta": "Chcę zobaczyć ProLex w mojej kancelarii.",
+      "modules": [
+        {
+          "name": "Zarządzanie sprawami",
+          "features": [
+            "Lista spraw.",
+            "Sygnatury.",
+            "Sądy.",
+            "Strony postępowania.",
+            "Pełnomocnicy.",
+            "Wyszukiwanie.",
+            "Archiwum.",
+            "Najbliższe terminy."
+          ],
+          "benefit": "Odnajdujesz sprawy i terminy w jednym miejscu.",
+          "description": "Lista spraw.",
+          "problem": "Sprawy, terminy i sygnatury są rozproszone po plikach.",
+          "source": "4",
+          "icon": "▤"
+        },
+        {
+          "name": "Pulpit sprawy",
+          "features": [
+            "Aktualny stan sprawy.",
+            "Brakujące dowody.",
+            "Terminy i rozprawy.",
+            "Ostatnie pisma.",
+            "Rozmowy z klientem.",
+            "Punkty wymagające opracowania."
+          ],
+          "benefit": "Widzisz braki materiału i najbliższe działania.",
+          "description": "Aktualny stan sprawy.",
+          "problem": "Trudno ocenić, jakie dowody i czynności są jeszcze potrzebne.",
+          "source": "5",
+          "icon": "◇"
+        },
+        {
+          "name": "Rozmowy z klientami",
+          "features": [
+            "Dyktowanie notatek.",
+            "Analiza notatek przez AI.",
+            "Wyodrębnianie faktów, żądań, dowodów, ryzyk i zadań.",
+            "Zatwierdzanie propozycji przez pełnomocnika.",
+            "Przekształcanie notatek w elementy pisma procesowego."
+          ],
+          "benefit": "Zamieniasz notatki w punkty do oceny pełnomocnika.",
+          "description": "Dyktowanie notatek.",
+          "problem": "Notatki z rozmów z klientami trzeba ręcznie zamieniać w argumentację.",
+          "source": "6",
+          "icon": "↗"
+        },
+        {
+          "name": "Rejestr i tworzenie pism",
+          "features": [
+            "Formatki kancelarii.",
+            "Automatyczne uzupełnianie danych sprawy.",
+            "Nagłówki i podpisy.",
+            "Statusy dokumentów.",
+            "Historia wersji.",
+            "Pisma własne, strony przeciwnej i sądu.",
+            "Propozycje struktury pisma generowane przez AI."
+          ],
+          "benefit": "Tworzysz pisma według formatek kancelarii.",
+          "description": "Formatki kancelarii.",
+          "problem": "Każde pismo zaczyna się od kopiowania starych wzorów.",
+          "source": "8",
+          "icon": "✦"
+        },
+        {
+          "name": "Edytor pism procesowych",
+          "features": [
+            "Petitum.",
+            "Uzasadnienie.",
+            "Wnioski dowodowe.",
+            "Sekcje dokumentu.",
+            "Dostęp do faktów i dowodów z poziomu edytora.",
+            "Autozapis.",
+            "Kontrola brakujących elementów.",
+            "Historia wersji."
+          ],
+          "benefit": "Fakty i dowody są dostępne podczas redagowania.",
+          "description": "Petitum.",
+          "problem": "Fakty, dowody i treść pisma są w osobnych oknach.",
+          "source": "9",
+          "icon": "⌘"
+        },
+        {
+          "name": "Inteligentna obsługa załączników",
+          "features": [
+            "Odnośniki do kart dowodowych.",
+            "Automatyczna numeracja.",
+            "Automatyczne zestawianie wykazu załączników.",
+            "Dodawanie dowodów z poziomu pisma.",
+            "Eksport do DOCX i PDF."
+          ],
+          "benefit": "Wykaz załączników wynika z odnośników.",
+          "description": "Odnośniki do kart dowodowych.",
+          "problem": "Wykazy załączników i numerację trzeba aktualizować ręcznie.",
+          "source": "10",
+          "icon": "◉"
+        },
+        {
+          "name": "Tryb czytania i korekty",
+          "features": [
+            "Zaznaczanie fragmentu dokumentu.",
+            "Korekta poleceniami głosowymi.",
+            "Porównywanie wersji przed zatwierdzeniem.",
+            "Przypisywanie dowodu do fragmentu pisma.",
+            "Podgląd dowodu."
+          ],
+          "benefit": "Porównujesz propozycje przed zapisem.",
+          "description": "Zaznaczanie fragmentu dokumentu.",
+          "problem": "Korekta pisma wymaga przenoszenia treści między widokami.",
+          "source": "11",
+          "icon": "▤"
+        },
+        {
+          "name": "Rejestr dowodów",
+          "features": [
+            "Numeracja dowodów.",
+            "Status dostępności.",
+            "Tezy dowodowe.",
+            "Powiązania z dokumentami.",
+            "Pliki z Dysku Google.",
+            "Informacja o pismach, w których powołano dowód."
+          ],
+          "benefit": "Widzisz, gdzie dowód został powołany.",
+          "description": "Numeracja dowodów.",
+          "problem": "Nie wiadomo, które dowody zostały już użyte w pismach.",
+          "source": "12",
+          "icon": "◇"
+        },
+        {
+          "name": "Karty dowodowe",
+          "features": [
+            "Cytaty.",
+            "Zrzuty ekranu.",
+            "Nagrania.",
+            "Fragmenty transkrypcji.",
+            "Strony skanów.",
+            "Daty, nadawcy i miejsca.",
+            "Powiązania z faktami sprawy."
+          ],
+          "benefit": "Łączysz konkretny fragment dowodu z faktami.",
+          "description": "Cytaty.",
+          "problem": "Konkretny cytat lub fragment nagrania trudno odnaleźć.",
+          "source": "13",
+          "icon": "↗"
+        },
+        {
+          "name": "Rejestr faktów",
+          "features": [
+            "Porządkowanie faktów wymagających wykazania.",
+            "Łączenie faktów z dowodami.",
+            "Zestawienia.",
+            "Wstawianie faktów do pism.",
+            "Rozbudowa argumentacji."
+          ],
+          "benefit": "Porządkujesz argumentację według faktów.",
+          "description": "Porządkowanie faktów wymagających wykazania.",
+          "problem": "Powiązania między faktami i materiałem dowodowym nie są uporządkowane.",
+          "source": "13",
+          "icon": "✦"
+        },
+        {
+          "name": "Mapa sprawy",
+          "features": [
+            "Chronologia zdarzeń.",
+            "Pisma wszystkich stron.",
+            "Orzeczenia i postanowienia.",
+            "Rozprawy.",
+            "Terminy.",
+            "Wątki tematyczne.",
+            "Powiązania dowodowe."
+          ],
+          "benefit": "Śledzisz przebieg sprawy i wątki.",
+          "description": "Chronologia zdarzeń.",
+          "problem": "Chronologia sprawy i pisma stron pozostają w odrębnych folderach.",
+          "source": "14",
+          "icon": "⌘"
+        },
+        {
+          "name": "Asystent AI dla kancelarii",
+          "features": [
+            "Redagowanie tekstów.",
+            "Proponowanie wariantów.",
+            "Rozbudowywanie fragmentów.",
+            "Dyktowanie.",
+            "Korekta głosowa.",
+            "Praca w kontekście zgromadzonych materiałów.",
+            "Cofanie zmian.",
+            "Weryfikacja prawna i decyzja o wykorzystaniu propozycji należą do pełnomocnika."
+          ],
+          "benefit": "AI wspiera redakcję, a decyzje pozostają po stronie prawnika.",
+          "description": "Redagowanie tekstów.",
+          "problem": "Redakcja powtarzalnych fragmentów zajmuje czas pełnomocnika.",
+          "source": "15",
+          "icon": "◉"
+        },
+        {
+          "name": "Import, eksport i integracje",
+          "features": [
+            "Google Drive.",
+            "Import pism DOCX.",
+            "Import kartoteki sprawy.",
+            "Odczyt transkrypcji.",
+            "Claude.",
+            "Whisper.",
+            "Lokalna lub chmurowa transkrypcja zależnie od konfiguracji.",
+            "Eksport Word i PDF."
+          ],
+          "benefit": "Przenosisz dotychczasowe materiały i eksportujesz pisma.",
+          "description": "Google Drive.",
+          "problem": "Import i eksport dokumentów wymaga ręcznego porządkowania.",
+          "source": "16",
+          "icon": "▤"
+        },
+        {
+          "name": "Dostępność i bezpieczeństwo",
+          "features": [
+            "Komputer, telefon i tablet.",
+            "Instalacja z przeglądarki.",
+            "Role użytkowników w sprawie.",
+            "Zaproszenia e-mail.",
+            "Ograniczenie dostępu do własnych spraw.",
+            "Dane na serwerze kancelarii w opisanym modelu wdrożenia.",
+            "Klucze API przechowywane po stronie serwera.",
+            "Możliwość lokalnej transkrypcji.",
+            "Jasny i ciemny motyw oraz szybkie polecenia ⌘K (PDF, s. 17)."
+          ],
+          "benefit": "Dostęp do spraw jest ograniczony rolami.",
+          "description": "Komputer, telefon i tablet.",
+          "problem": "Nie wszyscy użytkownicy powinni widzieć każdą sprawę.",
+          "source": "18",
+          "icon": "◇"
+        }
+      ],
+      "visible": true,
+      "media": []
+    }
+  ],
+  "services": [
+    "Dedykowane CRM",
+    "Automatyzacja sprzedaży",
+    "Automatyzacja pracy biurowej",
+    "Systemy obsługi klientów",
+    "Automatyzacja obiegu dokumentów",
+    "Integracje API",
+    "Wdrożenia AI",
+    "Systemy raportowe",
+    "Panele administracyjne",
+    "Aplikacje branżowe",
+    "Rozwiązania dla e-commerce",
+    "Modernizacja istniejącego oprogramowania",
+    "Migracja danych i integracja narzędzi"
+  ],
+  "segments": [
+    [
+      "Małe i średnie przedsiębiorstwa",
+      "Rozproszone narzędzia → wspólne środowisko pracy."
+    ],
+    [
+      "Firmy handlowe",
+      "Brak obrazu sprzedaży → raporty i automatyzacja."
+    ],
+    [
+      "Hurtownie",
+      "Ręczne rabaty i ceny → uporządkowana obsługa B2B."
+    ],
+    [
+      "Sklepy internetowe",
+      "Rozproszone zamówienia → integracja sprzedaży i alarmy."
+    ],
+    [
+      "Firmy usługowe",
+      "Terminy i korespondencja → zadania, kalendarz, poczta."
+    ],
+    [
+      "Kancelarie prawne",
+      "Rozproszone dowody → cyfrowa kartoteka spraw."
+    ],
+    [
+      "Zespoły projektowe",
+      "Niejasna odpowiedzialność → przepływy pracy."
+    ],
+    [
+      "Rozwijające się firmy",
+      "Właściciel jako wąskie gardło → delegowanie i automatyzacja."
+    ],
+    [
+      "Firmy z wieloma systemami",
+      "Ręczne przenoszenie danych → integracje API."
+    ]
+  ],
+  "steps": [
+    [
+      "Poznajemy Twoją firmę",
+      "Analizujemy procesy, problemy, istniejące narzędzia i potrzeby zespołu."
+    ],
+    [
+      "Projektujemy rozwiązanie",
+      "Dobieramy moduły, integracje i sposób działania systemu."
+    ],
+    [
+      "Tworzymy i konfigurujemy",
+      "Dostosowujemy oprogramowanie do specyfiki przedsiębiorstwa."
+    ],
+    [
+      "Przenosimy dane i integrujemy",
+      "Łączymy rozwiązanie z obecnym środowiskiem pracy."
+    ],
+    [
+      "Wdrażamy i szkolimy",
+      "Wprowadzamy system do codziennej pracy zespołu."
+    ],
+    [
+      "Rozwijamy razem z firmą",
+      "Uzupełniamy system o funkcje wynikające z rzeczywistych potrzeb."
+    ]
+  ],
+  "faq": [
+    [
+      "Czym zajmuje się FractalFoundry?",
+      "Projektujemy, tworzymy i integrujemy oprogramowanie usprawniające pracę małych i średnich firm."
+    ],
+    [
+      "Czy tworzycie dedykowane systemy CRM?",
+      "Tak. Projektujemy rozwiązania wokół procesów, danych i zespołu klienta."
+    ],
+    [
+      "Czy można połączyć system z obecnym oprogramowaniem?",
+      "Tak, po analizie możliwości technicznych i zakresu dostępu."
+    ],
+    [
+      "Czy musimy wdrażać wszystkie moduły?",
+      "Nie. Zakres ustalamy według potrzeb i można go rozszerzać stopniowo."
+    ],
+    [
+      "Czy rozwiązania działają na telefonie?",
+      "Prezentowane systemy wspierają pracę mobilną; zakres dopasowujemy do wdrożenia."
+    ],
+    [
+      "Czy tworzycie oprogramowanie dla konkretnej branży?",
+      "Tak, projektujemy rozwiązania branżowe po analizie procesów."
+    ],
+    [
+      "Jak wygląda wdrożenie?",
+      "Od analizy i projektu przez konfigurację, migrację i szkolenie po dalszy rozwój."
+    ],
+    [
+      "Jak rozliczane są koszty wdrożenia?",
+      "Wycena zależy od zakresu, integracji i konfiguracji. Koszty usług zewnętrznych ustalamy osobno."
+    ],
+    [
+      "Czy można rozwijać system w przyszłości?",
+      "Tak, modułowa architektura pozwala planować następne etapy."
+    ],
+    [
+      "Jak rozwiązujecie kwestie dostępu do danych?",
+      "Ustalamy role, minimalne uprawnienia i model przechowywania danych dla danego wdrożenia."
+    ],
+    [
+      "Czy pracownicy otrzymują szkolenie?",
+      "Szkolenie zespołu jest etapem wdrożenia."
+    ],
+    [
+      "Czy sztuczna inteligencja może wspierać codzienną pracę firmy?",
+      "Tak, np. przygotowując szkice, porządkując notatki i wyszukując informacje, z kontrolą użytkownika."
+    ],
+    [
+      "Czy można zobaczyć prezentację oprogramowania?",
+      "Tak, skorzystaj z prezentacji na stronie lub poproś o prezentację dopasowaną do firmy."
+    ]
+  ],
+  "problems": [
+    "Informacje rozproszone po aplikacjach",
+    "Zadania w zeszytach i komunikatorach",
+    "Dokumenty trudne do odnalezienia",
+    "Brak kontroli nad terminami",
+    "Ręczne przepisywanie danych",
+    "Powtarzalna obsługa poczty",
+    "Brak obrazu sprzedaży i rentowności",
+    "Właściciel jako wąskie gardło"
+  ],
+  "advantages": [
+    "Dopasowanie do procesów firmy",
+    "Modułowe, stopniowe wdrożenia",
+    "Integracje istniejących narzędzi",
+    "Automatyzacja powtarzalnych czynności",
+    "Praktyczne AI",
+    "Kontrola dostępu do danych",
+    "Komputer i telefon",
+    "Rozwój wraz z firmą"
+  ],
+  "headings": {
+    "problems": "Czy Twoja firma pracuje w ten sposób?",
+    "products": "Trzy rozwiązania. Jeden cel. Sprawniejsza firma.",
+    "services": "Nie musisz dopasowywać firmy do oprogramowania.",
+    "segments": "Dla kogo tworzymy?",
+    "deployment": "Od rozmowy do działającego systemu.",
+    "why": "Technologia, która służy biznesowi.",
+    "faq": "Najczęściej zadawane pytania",
+    "contact": "Opowiedz nam, co chcesz usprawnić w swojej firmie."
+  },
+  "sectionOrder": [
+    "problems",
+    "products",
+    "services",
+    "segments",
+    "deployment",
+    "why",
+    "faq",
+    "contact"
+  ],
+  "hiddenSections": [],
+  "seo": {
+    "title": "FractalFoundry — CRM, automatyzacja i AI dla firm",
+    "description": "Dedykowane systemy CRM, automatyzacja procesów biznesowych i inteligentne aplikacje dla MŚP. Poznaj Proflow, Lisę i ProLex.",
+    "canonical": "",
+    "ogImage": ""
+  },
+  "company": {
+    "legalName": "",
+    "email": "",
+    "phone": "",
+    "address": "",
+    "nip": "",
+    "privacy": "",
+    "footer": "Oprogramowanie, które pracuje dla Twojej firmy."
+  },
+  "animation": true,
+  "logo": "",
+  "favicon": "",
+  "heroImage": "",
+  "copy": {
+    "heroEyebrow": "SOFTWARE HOUSE DLA MŚP",
+    "heroFoot1": "◇ Dedykowane systemy",
+    "heroFoot2": "✦ Automatyzacja i AI",
+    "heroFoot3": "↗ Integracje",
+    "problemTitle": "Jeden uporządkowany system pracy.",
+    "problemText": "Połącz ludzi, dane i procesy. Zamiast kolejnej aplikacji — środowisko dopasowane do codzienności Twojej firmy.",
+    "problemCta": "Zobacz, jak to działa",
+    "productsIntro": "Gotowe rozwiązania, które możemy dopasować do Twojego sposobu pracy.",
+    "servicesIntro": "Dopasujemy oprogramowanie do Twojej firmy. Własne produkty mogą być punktem wyjścia do indywidualnego wdrożenia.",
+    "servicesCta": "Porozmawiajmy o Twoich procesach",
+    "deploymentCta": "Zacznijmy od rozmowy",
+    "contactIntro": "Nie musisz wiedzieć, jakiego systemu potrzebujesz. Zacznijmy od problemu, który chcesz rozwiązać.",
+    "contactTitle": "Porozmawiajmy o Twojej firmie",
+    "contactText": "Opisz swój sposób pracy i oczekiwany efekt.",
+    "contactCta": "Porozmawiajmy o rozwiązaniu",
+    "headerCta": "Porozmawiajmy",
+    "navStart": "Start",
+    "navProducts": "Produkty",
+    "navServices": "Usługi",
+    "navDeployment": "Wdrożenie",
+    "navContact": "Kontakt"
+  }
+}

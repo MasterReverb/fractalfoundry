@@ -1,0 +1,33 @@
+[build]
+  command = "npm run build"
+  publish = "public"
+  functions = "netlify/functions"
+[build.environment]
+  NODE_VERSION = "22"
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["scripts/style.css", "scripts/client.js", "scripts/admin.js", "scripts/admin.html", "scripts/admin.css"]
+  external_node_modules = ["sharp"]
+[[redirects]]
+  from = "/control-center"
+  to = "/admin.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/control-center/"
+  to = "/admin.html"
+  status = 301
+  force = true
+[[headers]]
+  for = "/control-center"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Strict-Transport-Security = "max-age=31536000"
